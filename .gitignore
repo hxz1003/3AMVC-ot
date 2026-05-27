@@ -1,21 +1,23 @@
-# 排除数据集文件夹
+# Dataset files
 **/dataset/
 
-# 排除 MATLAB 缓存文件
+# MATLAB cache and temporary files
 *.asv
 *.m~
 *.mex*
 *.mlappinstall
 *.mltbx
-
-# 排除临时文件
+slprj/
+sccprj/
+codegen/
+*.slxc
+*.autosave
+*.bak
 *.tmp
 *.temp
 *.log
 
-# 排除 macOS 系统文件
+# OS generated files
 .DS_Store
-
-# 排除 Windows 系统文件
 Thumbs.db
 desktop.ini
