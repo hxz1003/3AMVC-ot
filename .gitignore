@@ -1,0 +1,21 @@
+# Dataset files
+dataset/
+
+# MATLAB cache and temporary files
+*.asv
+*.m~
+*.mex*
+*.mlappinstall
+*.mltbx
+slprj/
+sccprj/
+codegen/
+*.slxc
+*.autosave
+*.bak
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
